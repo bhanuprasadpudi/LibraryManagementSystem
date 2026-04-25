@@ -26,7 +26,7 @@ A Java-based Library Management System designed using OOP principles, SOLID desi
 
 ## Class Diagram
 
-```mermaid
+```
 
 class Book {
   +String isbn
